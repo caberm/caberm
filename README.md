@@ -10,9 +10,9 @@ I work in cybersecurity operations and enjoy the engineering side of security: b
 
 **[Home Lab | Security Engineering & Detection Research](https://github.com/caberm/homelab-public)**
 
-I built a segmented lab with a Palo Alto PA-440 and Proxmox, deployed Wazuh in an isolated VM, and verified that firewall security events reached the SIEM.
+I built a segmented lab with Palo Alto, Proxmox and Wazuh. Recent work includes hardening hypervisor access, testing firewall rollback, and verifying continued SIEM telemetry.
 
-[Read the foundation build log](https://github.com/caberm/homelab-public/blob/main/updates/2026-11-foundation-status.md)
+[Foundation build](https://github.com/caberm/homelab-public/blob/main/updates/2026-11-foundation-status.md) · [Latest build update](https://github.com/caberm/homelab-public/blob/main/updates/2026-12-infrastructure-hardening.md)
 
 ## Experience
 
